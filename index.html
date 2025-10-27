@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Alunos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Login / Cadastro -->
+    <div id="auth-section">
+      <h2>Login</h2>
+      <form id="login-form">
+        <input type="email" id="login-email" placeholder="Email" required>
+        <input type="password" id="login-password" placeholder="Senha" required>
+        <button type="submit">Entrar</button>
+      </form>
+      <h2>Cadastro</h2>
+      <form id="register-form">
+        <input type="text" id="register-nome" placeholder="Nome" required>
+        <input type="email" id="register-email" placeholder="Email" required>
+        <input type="password" id="register-password" placeholder="Senha" required>
+        <button type="submit">Cadastrar</button>
+      </form>
+    </div>
+
+    <!-- Sistema -->
+    <div id="system-section" style="display:none;">
+      <button id="logout-btn">Sair</button>
+
+      <h2>Alunos</h2>
+      <input type="text" id="search-aluno" placeholder="Buscar aluno por nome ou ID">
+      <button id="list-alunos-btn">Listar Alunos</button>
+      <div id="alunos-list"></div>
+
+      <h2>Usuários</h2>
+      <button id="list-users-btn">Listar Usuários</button>
+      <div id="users-list"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
